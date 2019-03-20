@@ -6,7 +6,7 @@ To obtain temporary credentials, here's an example you run:
 
 ```aws sts get-session-token --serial-number arn-of-the-mfa-device --token-code code-from-token```
 
-It might look like this (where `123456789012` is your AWS account id, `USERNAME` is your IAM username, and `123456` is the 6-digit code provided by your MFA device):
+Your command will look like this:
 
 ```aws sts get-session-token --serial-number arn:aws:iam::123456789012:mfa/USERNAME --token-code 123456```
 
