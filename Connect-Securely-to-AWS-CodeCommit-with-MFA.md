@@ -1,12 +1,29 @@
-Generate HTTPS Git credentials via IAM
+# Prerequisites
+@todo: Generate temporary credentials wiki page
+1. Go to your terminal and type `aws s3 ls` to ensure you can access the AWS API using your temporary credentials.
 
-To create a new CodeCommit version-control repository, go to your [AWS console](https://console.aws.amazon.com/) and find the [CodeCommit](https://console.aws.amazon.com/codesuite/codecommit/) service. Click the **Create repository** button, enter a unique _repository name_ and a _description_ and click **Create repository**. Next, you will connect to the repository.
+# Generate HTTPS Git credentials via IAM
+
+1. Go to the [IAM Console](https://console.aws.amazon.com/iam/)
+1. Select **Users**
+1. Find and select your **User name**
+1. Click on the **Security credentials** tab
+1. Scroll to the _HTTPS Git credentials for AWS CodeCommit_ section
+1. Click the **Generate** button and download the credentials locally
+
+@todo: Image of Generating HTTPS creds
+
+# Create a new CodeCommit repo
+1. Go to your [AWS console](https://console.aws.amazon.com/) and find the [CodeCommit](https://console.aws.amazon.com/codesuite/codecommit/) service. 
+1. Click the **Create repository** button, 
+1. Enter a unique _repository name_ and a _description_ and click **Create repository**. 
+1. From the newly created repo, click on the **Create file** button. 
+1. Enter some test text. Enter a **File name** (For example, _file.txt_), **Author name**, **Email address**, a **Commit message** and click **Commit changes**.
 
 @todo: Image of CodeCommit create repo
 
-From the newly created repo, click on the **Create file** button. Enter some test text. Enter a **File name** (For example, _file.txt_), **Author name**, **Email address**, a **Commit message** and click **Commit changes**.
+# Connect to the CodeCommit repo
 
-Click **Clone URL** and select **Clone HTTPS**. This copies the command to your clipboard. 
-
-https://github.com/99designs/aws-vault
+1. With the newly created repo selected in the AWS CodeCommit console, click **Clone URL** and select **Clone HTTPS** (This copies the command to your clipboard). 
+1. Go back to your terminal and type the _git clone_ command. It should look something like `https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo`
 
