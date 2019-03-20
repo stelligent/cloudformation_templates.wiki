@@ -18,7 +18,7 @@ The instructions on this page describe how to successfully connect to a CodeComm
 # Create a new CodeCommit repo
 1. Go to your [AWS console](https://console.aws.amazon.com/) and find the [CodeCommit](https://console.aws.amazon.com/codesuite/codecommit/) service. 
 1. Click the **Create repository** button, 
-1. Enter a unique _repository name_ and a _description_ and click **Create repository**. 
+1. Enter a unique _repository name_ and a _description_ and click **Create**. 
 1. From the newly created repo, click on the **Create file** button. 
 1. Enter some test text. Enter a **File name** (For example, _file.txt_), **Author name**, **Email address**, a **Commit message** and click **Commit changes**.
 
