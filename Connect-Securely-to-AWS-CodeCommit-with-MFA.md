@@ -1,4 +1,4 @@
-The instructions on this page describe how to successfully connect to a CodeCommit repo from your command line using MFA.
+The instructions on this page describe how to successfully connect to a CodeCommit repo from your command line using MFA. It assumes you're connecting via HTTPS (i.e. not SSH).
 
 # Prerequisites
 1. Ensure you have created temporary credentials from your terminal by following the instructions at [Generating Temporary Credentials](Generating-Temporary-Credentials)
