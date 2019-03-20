@@ -13,7 +13,7 @@ The instructions on this page describe how to successfully connect to a CodeComm
 1. Scroll to the _HTTPS Git credentials for AWS CodeCommit_ section
 1. Click the **Generate** button and download the credentials locally
 
-![Generating HTTPS creds](https://github.com/stelligent/cloudformation_template/wiki/img/generating-https-creds.png)
+![Generating HTTPS creds](https://github.com/stelligent/cloudformation_templates/wiki/img/generating-https-creds.png)
 
 # Create a new CodeCommit repo
 1. Go to your [AWS console](https://console.aws.amazon.com/) and find the [CodeCommit](https://console.aws.amazon.com/codesuite/codecommit/) service. 
@@ -22,7 +22,7 @@ The instructions on this page describe how to successfully connect to a CodeComm
 1. From the newly created repo, click on the **Create file** button. 
 1. Enter some test text. Enter a **File name** (For example, _file.txt_), **Author name**, **Email address**, a **Commit message** and click **Commit changes**.
 
-![Create CodeCommit Repo](https://github.com/stelligent/cloudformation_template/wiki/img/create-codecommit-repo.png
+![Create CodeCommit Repo](https://github.com/stelligent/cloudformation_templates/wiki/img/create-codecommit-repo.png
 
 # Connect to the CodeCommit repo
 
