@@ -113,7 +113,7 @@ Incorrectly entering temporary session token
 **Solution**
 Ensure the `aws_session_token` in `~/.aws/credentials` is valid.
 
-# Incorrect Temporary Access Keys
+## Incorrect Temporary Access Keys
 
 **Error**
 ```An error occurred (SignatureDoesNotMatch) when calling the ListBuckets operation: The request signature we calculated does not match the signature you provided. Check your key and signing method.```
