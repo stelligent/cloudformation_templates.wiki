@@ -10,16 +10,16 @@ It might look like this (where `123456789012` is your AWS account id, `USERNAME`
 
 ```aws sts get-session-token --serial-number arn:aws:iam::123456789012:mfa/USERNAME --token-code 123456```
 
-You can obtain the full ARN for the `serial-number` by following these steps:
+You can obtain the full ARN for the `serial-number` above by following these steps:
 
-1. Go to your IAM console
-2. Select your user
+1. Go to your [IAM console](http://console.aws.amazon.com/iam/)
+2. Select your **User name**
 3. Select the **Security Credentials** tab
-4. Copy the value from the *Assigned MFA device* field
+4. Copy the value from the *Assigned MFA device* field and place in your clipboard
 
-You can obtain the full ARN for the `token-code` by going to your MFA device and getting the 6 digit code for your IAM user
+To get the `--token-code`, go to your MFA device (e.g. Google Authenticator)
 
-When running the `aws sts get-session-token` command, you'll get a response like this: 
+When running the `aws sts get-session-token` command from above, you should get a response like this: 
 
 ```{
 "Credentials": {
