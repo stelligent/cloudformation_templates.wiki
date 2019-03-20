@@ -27,5 +27,5 @@ The instructions on this page describe how to successfully connect to a CodeComm
 # Connect to the CodeCommit repo
 
 1. With the newly created repo selected in the AWS CodeCommit console, click **Clone URL** and select **Clone HTTPS** (This copies the command to your clipboard). 
-1. Go back to your terminal and type the _git clone_ command. It should look something like `https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo`
+1. Go back to your terminal and type the _git clone_ command. It should look something like `git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo`
 
