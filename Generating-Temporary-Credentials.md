@@ -50,13 +50,15 @@ Save the file and run your commands.
 
 # Troubleshooting
 
-## Incorrect "Permanent" Credentials - when calling `aws sts get-session-token`: 
+## Incorrect "Permanent" Credentials 
+
+When calling `aws sts get-session-token`
 
 **Error**
 ```An error occurred (InvalidClientTokenId) when calling the GetSessionToken operation: The security token included in the request is invalid.``` 
 
 **Solution**
-Update your credentials to use your access key id and secret access key as shown below:
+Update your access keys to use your "permanent" access key id and secret access key as shown below:
 
 ```sudo vim ~/.aws/credentials```
 
@@ -70,7 +72,7 @@ aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 
 ## Access Denied 
 
-When running a command (e.g. in this case, `aws s3 ls`) from the AWS CLI without temporary credentials:
+When running a command (e.g. `aws s3 ls`) from the AWS CLI without temporary credentials:
 
 **Error**
 ```An error occurred (AccessDenied) when calling the ListBuckets operation: Access Denied```
@@ -86,7 +88,7 @@ aws_access_key_id = AKIAIOSFODNN7EXAMPLE
 aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 aws_session_token = AQoDYXdzEJr...<remainder of security token>
 ```
-## Unable to Validate MFA code
+## Unable to Validate MFA Code
 
 **Error**
 ```An error occurred (AccessDenied) when calling the GetSessionToken operation: MultiFactorAuthentication failed, unable to validate MFA code.  Please verify your MFA serial number is valid and associated with this user.```
@@ -94,7 +96,7 @@ aws_session_token = AQoDYXdzEJr...<remainder of security token>
 **Solution**
 This usually occurs when running a `aws sts get-session-token --serial-number arn-of-the-mfa-device --token-code code-from-token` command from the AWS CLI using the wrong `--serial-number`. This also occurs if you're using the ARN for the *user* (vs. `mfa`): 
 
-## Incorrect MFA six-digit token
+## Incorrect MFA Token
 
 **Error**
 ```An error occurred (AccessDenied) when calling the GetSessionToken operation: MultiFactorAuthentication failed with invalid MFA one time pass code.```
@@ -103,13 +105,13 @@ This usually occurs when running a `aws sts get-session-token --serial-number ar
 Enter the correct 6-digit MFA token
 
 ## Incorrect Temporary Session Token
-Incorrectly entering temporary session token: 
+Incorrectly entering temporary session token 
 
 **Error**
 ```An error occurred (InvalidToken) when calling the ListBuckets operation: The provided token is malformed or otherwise invalid.```
 
 **Solution**
-Enter the correct temporary session token
+Ensure the `aws_session_token` in `~/.aws/credentials` is valid.
 
 # Incorrect Temporary Access Keys
 
@@ -117,16 +119,15 @@ Enter the correct temporary session token
 ```An error occurred (SignatureDoesNotMatch) when calling the ListBuckets operation: The request signature we calculated does not match the signature you provided. Check your key and signing method.```
 
 **Solution**
-Update the AWS credentials file with the correct Temporary Access Keys (i.e. AccessKeyId and/or SecretAccessKey)
+Ensure the `aws_access_key_id` and `aws_secret_access_key` in `~/.aws/credentials` are valid.
 
-
-## Missing Session Token
+## Invalid or Missing Session Token
 
 **Error**
 ```An error occurred (InvalidAccessKeyId) when calling the ListBuckets operation: The AWS Access Key Id you provided does not exist in our records.```
 
 **Solution**
-TBD
+Ensure the `aws_access_key_id` in `~/.aws/credentials` is valid.
 
 ## Local Credentials Contain the Session Credentials
 
@@ -136,17 +137,23 @@ Attempting to run the `aws sts get-session-token` command when the local credent
 ```An error occurred (AccessDenied) when calling the GetSessionToken operation: Cannot call GetSessionToken with session credentials```
 
 **Solution**
-TBD
+Ensure the `aws_access_key_id` and `aws_secret_access_key` in `~/.aws/credentials` are valid.
 
 ## CloudFormation Stack Error
 
-When launching a CloudFormation stack from the CLI. Here's an example you might see if access to SQS were denied without MFA: 
+When launching a CloudFormation stack from the CLI, here's an example you might see if access to SQS were denied without MFA: 
 
 ```API: sqs:CreateQueue Access to the resource https://sqs.us-east-1.amazonaws.com/ is denied.```
 
+## Invalid Credentials Calling a Specific Command
+
 Invalid credentials when calling a specific command (e.g. in this case, `aws s3 ls`): 
 
+**Error**
 ```An error occurred (InvalidAccessKeyId) when calling the ListBuckets operation: The AWS Access Key Id you provided does not exist in our records.```
+
+**Solution**
+Ensure the `aws_access_key_id` and `aws_secret_access_key`, and `aws_session_token` in `~/.aws/credentials` are valid.
 
 # Automating Credentials Generation
 
