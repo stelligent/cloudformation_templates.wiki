@@ -13,7 +13,7 @@ The instructions on this page describe how to successfully connect to a CodeComm
 1. Scroll to the _HTTPS Git credentials for AWS CodeCommit_ section
 1. Click the **Generate** button and download the credentials locally
 
-![Generating HTTPS creds](https://github.com/stelligent/cloudformation_templates/wiki/img/generating-https-creds.png)
+![Generating HTTPS creds](https://github.com/stelligent/cloudformation_templates/wiki/img/generating-https-creds-1.png)
 
 # Create a new CodeCommit repo
 1. Go to your [AWS console](https://console.aws.amazon.com/) and find the [CodeCommit](https://console.aws.amazon.com/codesuite/codecommit/) service. 
