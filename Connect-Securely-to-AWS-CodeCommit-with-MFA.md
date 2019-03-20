@@ -1,5 +1,7 @@
+The instructions on this page describe how to successfully connect to a CodeCommit repo from your command line using MFA.
+
 # Prerequisites
-@todo: Generate temporary credentials wiki page
+1. Ensure you have created temporary credentials from your terminal by following the instructions at [Generating Temporary Credentials](./wiki/Generating-Temporary-Credentials)
 1. Go to your terminal and type `aws s3 ls` to ensure you can access the AWS API using your temporary credentials.
 
 # Generate HTTPS Git credentials via IAM
