@@ -155,6 +155,7 @@ Invalid credentials when calling a specific command (e.g. in this case, `aws s3 
 **Solution**
 Ensure the `aws_access_key_id` and `aws_secret_access_key`, and `aws_session_token` in `~/.aws/credentials` are valid.
 
-# Automating Credentials Generation
+# Resources for Automating Credentials Generation
 
-See https://github.com/99designs/aws-vault
+* [aws-vault](https://github.com/99designs/aws-vault)
+* [aws-mfa-script](https://github.com/asagage/aws-mfa-script)
