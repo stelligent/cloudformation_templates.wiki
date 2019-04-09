@@ -35,5 +35,5 @@ git config --global credential.UseHttpPath true
 1. From the [AWS CodeCommit console](https://console.aws.amazon.com/codecommit/), click **Clone URL** from the repo you just created and select **Clone HTTPS** (This copies the command to your clipboard). 
 1. Go back to your terminal and paste (or type) the _git clone_ command. It should look something like `git clone https://git-codecommit.us-east-1.amazonaws.com/v1/repos/codecommit-demo`
 
-More information can be found at [Step 3: Set Up the Credential Helper ](https://docs.aws.amazon.com/codecommit/latest/userguide/setting-up-https-unixes.html#setting-up-https-unixes-credential-helper)
+More information can be found at [Step 3: Set Up the Credential Helper ](https://docs.aws.amazon.com/codecommit/latest/userguide/setting-up-https-unixes.html#setting-up-https-unixes-credential-helper). Take particular note if you are using the default version of Git as it stores your credentials in the Keychain Access Utility so you will need to delete these values every time you obtain a new MFA token.
 
