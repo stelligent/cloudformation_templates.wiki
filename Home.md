@@ -34,7 +34,7 @@ In this section, you learn where to upload CloudFormation templates so that you 
 
 ```<a href="https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=STACK-NAME&amp;templateURL=https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml"><img class="alignnone" src="https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png" alt="" width="144" height="27"/></a><div>```
 
-The above HTML markup gets convered in this: 
+The above HTML markup gets converted in this: 
 
 [![Launch CFN stack](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-east-1#cstack=sn%7ESTACK-NAME%7Cturl%7Ehttps://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml) 
 
