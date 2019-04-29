@@ -14,17 +14,17 @@ In this section, you learn where to upload CloudFormation templates so that you 
 
 ```mkdir _example```
 
-3. Change to the new directory
+3. Change to the new directory:
 
 ```cd _example```
 
-4. Make an empty CloudFormation template
+4. Make an empty CloudFormation template:
 
 ```touch example.yml```
 
 4. Put the CloudFormation template configuration in this file and save
 
-5. After locally testing, commit the code to GitHub:
+5. After testing against an AWS account, commit the code to GitHub:
 
 ```git add ~/cloudformation_templates/labs/_example```
 
