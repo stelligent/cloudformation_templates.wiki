@@ -18,8 +18,7 @@ In this section, you learn where to upload CloudFormation templates so that you 
 `git commit -am "new CloudFormation template used in Stelligent blog && git push`
 6. Go to the blog you're editing and put the following in the HTML text (making the approriate changes based on the name of your directory/CloudFormation template name):
 
-```&lt;a href="https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=STACK-NAME&amp;templateURL=https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml"&gt;&lt;img class="alignnone" src="https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png" alt="" width="144" height="27"/&gt;&lt;/a&gt;
-&lt;div&gt;```
+```&lt;a href="https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=STACK-NAME&amp;templateURL=https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml"&gt;&lt;img class="alignnone" src="https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png" alt="" width="144" height="27"/&gt;&lt;/a&gt;&lt;div&gt;```
 
 # Creating a cloudformation_templates panel  
 
