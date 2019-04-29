@@ -2,20 +2,20 @@
 
 In this section, you learn where to upload CloudFormation templates so that you can use them publicly via a Launch Stack button or other. There is a CodePipeline that runs in Stelligent's production account that copies all files in this repo to an S3 bucket set to **public-read**.
 
-1. From your user directory, clone this repo (or get the latest via `git pull`)
-`git clone https://github.com/stelligent/cloudformation_templates.git`
-2. Change the directory to `labs`
-`cd ~/cloudformation_templates/labs`
-3. Make a new directory or use an existing directory within `labs`. In this example, I am using `_example`
-`mkdir _example`
+1. From your user directory, clone this repo (or get the latest via `git pull`):
+```git clone https://github.com/stelligent/cloudformation_templates.git```
+2. Change the directory to `labs`:
+```cd ~/cloudformation_templates/labs```
+3. Make a new directory or use an existing directory within `labs`. In this example, I am using `_example`:
+```mkdir _example```
 3. Change to the new directory
-`cd _example`
+```cd _example```
 4. Make an empty CloudFormation template
-`touch example.yml`
+```touch example.yml```
 4. Put the CloudFormation template configuration in this file and save
 5. After locally testing, commit the code to GitHub
-`git add ~/cloudformation_templates/labs/_example`
-`git commit -am "new CloudFormation template used in Stelligent blog && git push`
+```git add ~/cloudformation_templates/labs/_example```
+```git commit -am "new CloudFormation template used in Stelligent blog && git push```
 6. Go to the blog you're editing and put the following in the HTML text (making the approriate changes based on the name of your directory/CloudFormation template name):
 
 ```<a href="https://console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/new?stackName=STACK-NAME&amp;templateURL=https://s3.amazonaws.com/cloudformation-templates-stelligent/labs/_example/example.yml"><img class="alignnone" src="https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png" alt="" width="144" height="27"/></a><div>```
