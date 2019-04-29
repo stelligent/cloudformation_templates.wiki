@@ -1,6 +1,6 @@
 # Publishing CloudFormation templates with a Launch Stack button
 
-In this section, you learn where to upload CloudFormation templates so that you can use them publicly via a Launch Stack button or other. There is a CodePipeline that runs in Stelligent's production account that copies all files in this repo to an S3 bucket set to **public-read**.
+In this section, you learn where to upload CloudFormation templates so that you can use them publicly via a Launch Stack button or for other purposes. There is a CodePipeline that runs in Stelligent's production account that copies all files in this repo to an S3 bucket set to **public-read**.
 
 1. From your user directory, clone this repo (or get the latest via `git pull`):
 
